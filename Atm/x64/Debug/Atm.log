@@ -1,0 +1,5 @@
+﻿  Atm.cpp
+C:\Users\ALfajr\source\repos\Atm\Atm\Atm.cpp(32,26): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\ALfajr\source\repos\Atm\Atm\Atm.cpp(239,1): warning C4715: 'GetQuickWithDrawAmount': not all control paths return a value
+C:\Users\ALfajr\source\repos\Atm\Atm\Atm.cpp(196,1): warning C4715: 'DepositBalanceToClientByAccountNumber': not all control paths return a value
+  Atm.vcxproj -> C:\Users\ALfajr\source\repos\Atm\x64\Debug\Atm.exe
